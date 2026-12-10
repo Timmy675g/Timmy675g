@@ -1,5 +1,12 @@
-# 💫 About Me:
-🎓High School Student & Infrastructure Hobbyist<br>I’m a student who dreamed to be a Cloud Engineer. While I started with Python and Frontend, I’m currently obsessed with Cloud Infrastructure and automation.<br><br>🚀 Current Project: Building and Managing automated, self healing Minecraft Server Docker on Google Cloud Platform ( GCP ).<br><br>📦 Tech I’m breaking into: Docker, Bash Scripting, and Linux.<br><br>🎧 Vibe: Just an introverted High Schooler with a terminal window and music playing.<br><br>"The Difference about Website Based Server and Self Made Server is just one is more easy and one is more freedom and more fun"
+### About Me
+
+High school student and infrastructure hobbyist aiming to become a Cloud Engineer. I started out with Python and frontend development, but lately I spend most of my time messing around with cloud infrastructure, Linux, and automation.
+
+* Current Project: Building and managing an automated, self-healing Dockerized Minecraft server on Oracle Cloud Infrastructure ( OCI ), along with a Fabric music streaming mod ([MineTunes](https://github.com/Timmy675g/MineTunes)).
+* Learning: Docker, Bash scripting, and Linux system administration.
+* Usually sitting in front of a terminal with music playing in the background.
+
+> "The Difference about Website Based Server and Self Made Server is just one is more easy and one is more freedom and more fun"
 
 
 ## 🌐 Socials:
